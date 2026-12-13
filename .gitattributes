@@ -1,0 +1,3 @@
+Proyectos/*.sh text eol=lf
+Proyectos/**/*.pt binary
+Proyectos/**/*.safetensors binary

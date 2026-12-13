@@ -1,0 +1,12 @@
+/Colab/
+/.venv/
+/.venv-ubuntu/
+/IA_Ubuntu*/
+/Proyectos/**/*.zip
+__pycache__/
+/Proyectos/01_juego/partidas/
+/Proyectos/01_juego/modelos/
+/Proyectos/01_juego/datos_esquivar.csv
+/Proyectos/02_rostros/fuentes/
+/Proyectos/02_rostros/dataset/
+/Proyectos/02_rostros/resultado/
