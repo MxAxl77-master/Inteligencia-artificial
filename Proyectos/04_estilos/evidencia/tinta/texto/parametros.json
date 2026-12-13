@@ -1,0 +1,11 @@
+{
+  "prompt": "axtinta style, a red hot air balloon floating over a mountain lake at sunset",
+  "semillas": [
+    42,
+    73
+  ],
+  "pasos": 25,
+  "guia": 7.5,
+  "modelo": "modelo_lora",
+  "fuerza": null
+}

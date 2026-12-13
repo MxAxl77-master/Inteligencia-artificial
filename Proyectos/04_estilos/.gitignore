@@ -1,0 +1,8 @@
+.venv/
+base/
+base_copia_d/
+salidas/
+fotos/
+/foto.jpg
+*.log
+__pycache__/

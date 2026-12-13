@@ -1,0 +1,16 @@
+{
+  "base": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "torch": "2.14.1+cu130",
+  "ejemplos": 18,
+  "resolucion": 512,
+  "rango": 4,
+  "tasa": 0.0001,
+  "lote": 1,
+  "semilla": 42,
+  "parametros": 797184,
+  "objetivo": 300,
+  "pasos": 300,
+  "segundos": 117.0
+}

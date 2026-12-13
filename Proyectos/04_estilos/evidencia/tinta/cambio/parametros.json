@@ -1,0 +1,11 @@
+{
+  "prompt": "axtinta style, black ink drawing of a red hot air balloon above a pine forest, mountains, hatched lines on cream paper",
+  "semillas": [
+    42,
+    73
+  ],
+  "pasos": 25,
+  "guia": 7.5,
+  "modelo": "modelo_lora",
+  "fuerza": 0.82
+}

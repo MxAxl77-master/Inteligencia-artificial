@@ -1,0 +1,11 @@
+{
+  "prompt": "axpapel style, layered paper cut illustration of a red hot air balloon above a pine forest, mountains, orange sunset",
+  "semillas": [
+    42,
+    73
+  ],
+  "pasos": 25,
+  "guia": 7.5,
+  "modelo": "modelo_lora",
+  "fuerza": 0.82
+}
