@@ -1,0 +1,467 @@
+{
+  "personas": [
+    "axel",
+    "farid",
+    "fernanfloo",
+    "german",
+    "luisito"
+  ],
+  "entrenamiento": 4000,
+  "prueba": 1000,
+  "columnas": [
+    "axel",
+    "farid",
+    "fernanfloo",
+    "german",
+    "luisito",
+    "Desconocido"
+  ],
+  "modelos": {
+    "eigen": {
+      "formato": {
+        "lado": 24,
+        "sigma": 8,
+        "ruido": 8,
+        "suavizado": 0,
+        "suavizado_final": 0
+      },
+      "textura": null,
+      "segundos": {
+        "preparar_y_calibrar": 19.268,
+        "ajuste_final": 4.589,
+        "guardar_y_cargar": 4.073,
+        "evaluar": 3.292
+      },
+      "lado": 24,
+      "umbral": 1069.8070851430105,
+      "aciertos_validacion": 2862,
+      "matriz": [
+        [
+          99,
+          51,
+          15,
+          12,
+          21,
+          2
+        ],
+        [
+          8,
+          147,
+          0,
+          26,
+          4,
+          15
+        ],
+        [
+          15,
+          2,
+          105,
+          20,
+          19,
+          39
+        ],
+        [
+          40,
+          3,
+          20,
+          111,
+          10,
+          16
+        ],
+        [
+          2,
+          1,
+          2,
+          16,
+          162,
+          17
+        ]
+      ],
+      "umbral_estricto": 975.7243463192375,
+      "matriz_estricta": [
+        [
+          88,
+          43,
+          12,
+          10,
+          19,
+          28
+        ],
+        [
+          0,
+          46,
+          0,
+          1,
+          0,
+          153
+        ],
+        [
+          1,
+          0,
+          57,
+          7,
+          3,
+          132
+        ],
+        [
+          12,
+          1,
+          10,
+          63,
+          1,
+          113
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          113,
+          79
+        ]
+      ],
+      "aciertos": 624,
+      "rechazos": 89,
+      "confusiones": 287,
+      "exactitud": 0.624,
+      "matriz_sin_rechazo": [
+        [
+          101,
+          51,
+          15,
+          12,
+          21
+        ],
+        [
+          8,
+          153,
+          1,
+          34,
+          4
+        ],
+        [
+          18,
+          3,
+          128,
+          23,
+          28
+        ],
+        [
+          43,
+          3,
+          23,
+          119,
+          12
+        ],
+        [
+          4,
+          2,
+          4,
+          19,
+          171
+        ]
+      ],
+      "exactitud_sin_rechazo": 0.672
+    },
+    "fisher": {
+      "formato": {
+        "lado": 20,
+        "sigma": 4,
+        "ruido": 8,
+        "suavizado": 1,
+        "suavizado_final": 0
+      },
+      "textura": null,
+      "segundos": {
+        "preparar_y_calibrar": 13.151,
+        "ajuste_final": 3.853,
+        "guardar_y_cargar": 0.401,
+        "evaluar": 2.855
+      },
+      "lado": 20,
+      "umbral": 34.69530397619647,
+      "aciertos_validacion": 2979,
+      "matriz": [
+        [
+          130,
+          2,
+          12,
+          52,
+          4,
+          0
+        ],
+        [
+          1,
+          183,
+          0,
+          2,
+          3,
+          11
+        ],
+        [
+          1,
+          1,
+          166,
+          18,
+          11,
+          3
+        ],
+        [
+          22,
+          0,
+          12,
+          156,
+          8,
+          2
+        ],
+        [
+          6,
+          9,
+          2,
+          12,
+          169,
+          2
+        ]
+      ],
+      "umbral_estricto": 26.680532315583058,
+      "matriz_estricta": [
+        [
+          130,
+          2,
+          12,
+          52,
+          4,
+          0
+        ],
+        [
+          1,
+          168,
+          0,
+          2,
+          3,
+          26
+        ],
+        [
+          1,
+          1,
+          159,
+          17,
+          11,
+          11
+        ],
+        [
+          18,
+          0,
+          12,
+          154,
+          7,
+          9
+        ],
+        [
+          4,
+          7,
+          2,
+          12,
+          168,
+          7
+        ]
+      ],
+      "aciertos": 804,
+      "rechazos": 18,
+      "confusiones": 178,
+      "exactitud": 0.804,
+      "matriz_sin_rechazo": [
+        [
+          130,
+          2,
+          12,
+          52,
+          4
+        ],
+        [
+          1,
+          193,
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          168,
+          19,
+          11
+        ],
+        [
+          22,
+          0,
+          12,
+          158,
+          8
+        ],
+        [
+          7,
+          9,
+          2,
+          12,
+          170
+        ]
+      ],
+      "exactitud_sin_rechazo": 0.819
+    },
+    "lbph": {
+      "formato": {
+        "lado": 100,
+        "sigma": 6,
+        "ruido": 8,
+        "suavizado": 0,
+        "suavizado_final": 1
+      },
+      "textura": {
+        "radius": 3,
+        "neighbors": 5,
+        "grid_x": 10,
+        "grid_y": 10
+      },
+      "segundos": {
+        "preparar_y_calibrar": 54.202,
+        "ajuste_final": 2.543,
+        "guardar_y_cargar": 8.388,
+        "evaluar": 14.539
+      },
+      "lado": 100,
+      "umbral": 190.84668959342466,
+      "aciertos_validacion": 3331,
+      "matriz": [
+        [
+          188,
+          0,
+          1,
+          5,
+          0,
+          6
+        ],
+        [
+          1,
+          135,
+          0,
+          32,
+          1,
+          31
+        ],
+        [
+          3,
+          0,
+          161,
+          4,
+          2,
+          30
+        ],
+        [
+          10,
+          2,
+          3,
+          180,
+          1,
+          4
+        ],
+        [
+          0,
+          3,
+          0,
+          2,
+          183,
+          12
+        ]
+      ],
+      "umbral_estricto": 170.99300896110307,
+      "matriz_estricta": [
+        [
+          166,
+          0,
+          1,
+          1,
+          0,
+          32
+        ],
+        [
+          0,
+          29,
+          0,
+          1,
+          0,
+          170
+        ],
+        [
+          3,
+          0,
+          73,
+          1,
+          0,
+          123
+        ],
+        [
+          2,
+          0,
+          0,
+          126,
+          0,
+          72
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          127,
+          73
+        ]
+      ],
+      "aciertos": 847,
+      "rechazos": 83,
+      "confusiones": 70,
+      "exactitud": 0.847,
+      "matriz_sin_rechazo": [
+        [
+          194,
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          2,
+          155,
+          0,
+          42,
+          1
+        ],
+        [
+          4,
+          1,
+          182,
+          7,
+          6
+        ],
+        [
+          11,
+          2,
+          4,
+          181,
+          2
+        ],
+        [
+          0,
+          3,
+          0,
+          2,
+          195
+        ]
+      ],
+      "exactitud_sin_rechazo": 0.907
+    }
+  },
+  "opencv": "5.1.0",
+  "lectura_s": 4.139,
+  "total_s": 135.306
+}

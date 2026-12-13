@@ -1,0 +1,60 @@
+{
+  "personas": [
+    "axel",
+    "farid",
+    "fernanfloo",
+    "german",
+    "luisito"
+  ],
+  "entrenamiento": 5000,
+  "prueba": 0,
+  "modelos": {
+    "eigen": {
+      "formato": {
+        "lado": 24,
+        "sigma": 8,
+        "ruido": 8,
+        "suavizado": 0,
+        "suavizado_final": 0
+      },
+      "textura": null,
+      "umbral": 1069.8070851430105,
+      "umbral_estricto": 975.7243463192375
+    },
+    "fisher": {
+      "formato": {
+        "lado": 20,
+        "sigma": 4,
+        "ruido": 8,
+        "suavizado": 1,
+        "suavizado_final": 0
+      },
+      "textura": null,
+      "umbral": 34.69530397619647,
+      "umbral_estricto": 26.680532315583058
+    },
+    "lbph": {
+      "formato": {
+        "lado": 100,
+        "sigma": 6,
+        "ruido": 8,
+        "suavizado": 0,
+        "suavizado_final": 1
+      },
+      "textura": {
+        "radius": 3,
+        "neighbors": 5,
+        "grid_x": 10,
+        "grid_y": 10
+      },
+      "umbral": 190.84668959342466,
+      "umbral_estricto": 170.99300896110307
+    }
+  },
+  "referencia": {
+    "entrenamiento": 4000,
+    "prueba": 1000,
+    "carpeta": "mejora_cinco"
+  },
+  "segundos": 41.977
+}
