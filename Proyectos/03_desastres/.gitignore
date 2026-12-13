@@ -1,0 +1,11 @@
+dataset/
+cache/
+salidas/
+videos/
+__pycache__/
+.venv/
+*.log
+
+dataset_6000/
+dataset_6000_respaldo_d/
+dataset_6000_en_c/
